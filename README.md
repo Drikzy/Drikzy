@@ -1,4 +1,4 @@
-# Salut, moi c'est Florian 👋
+# Bienvenue sur mon Github 👋
 
 Étudiant en informatique, passionné par la **cybersécurité défensive (SOC)**, les systèmes et le développement d'applications web.  
 Je documente mes projets pratiques, labs techniques et réalisations sur GitHub.
