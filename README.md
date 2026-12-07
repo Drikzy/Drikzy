@@ -25,4 +25,4 @@ Je documente mes projets pratiques, labs techniques et réalisations sur GitHub.
 ## 📫 Contact
 
 * **Adresse mail :** florian.pro0234@gmail.com
-* **LinkedIn :** ** linkedin.com/in/flgrimaud
+* **LinkedIn :** [linkedin.com/in/flgrimaud](https://www.linkedin.com/in/flgrimaud)
